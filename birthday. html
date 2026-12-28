@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Dii 💗</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;text-align:center;
+ font-family:Georgia,serif;
+ color:#593d59;
+ background:linear-gradient(135deg,#fff0f6,#f2eaff,#fff8f0);
+}
+main{max-width:700px;margin:auto;padding:25px 17px}
+.card{
+ background:#ffffffc9;border:1px solid #f1d8e9;
+ border-radius:25px;padding:25px;margin:20px 0;
+ box-shadow:0 8px 25px #a77b9a20;
+}
+.moon{font-size:42px;color:#b18a55}
+h1{font-size:35px;color:#a65d86}
+h2{color:#a65d86}
+p{font-size:17px;line-height:1.8}
+button{
+ background:#b8759b;color:white;border:0;
+ padding:13px 22px;border-radius:25px;
+ font-size:15px;margin:10px;cursor:pointer;
+}
+input{max-width:100%;margin:15px}
+#gallery{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:10px;margin-top:18px
+}
+#gallery img{
+ width:100%;height:190px;object-fit:cover;
+ border-radius:15px;border:3px solid white
+}
+footer{padding:25px;color:#9a7292}
+</style>
+</head>
+<body>
+<main>
+ <div class="card">
+  <div class="moon">☾</div>
+  <p><b>Bismillah-ir-Rahman-ir-Raheem</b></p>
+  <h1>Happy Birthday Dii! 💗</h1>
+  <h2>Meri Pyari Badi Behen</h2>
+  <p>
+   Assalamu Alaikum, meri pyaari Dii! 🌸<br>
+   Aaj ka din bohot special hai, kyunki aaj meri
+   sabse pyaari badi behen ka birthday hai.
+  </p>
+ </div>
+
+ <div class="card">
+  <h2>A Little Letter for You 💌</h2>
+  <p>
+   Dii, aap meri life ka bohot khoobsurat hissa ho.
+   Kabhi humari nok-jhok hoti hai, kabhi hasi-mazaak,
+   lekin aap mere liye hamesha special rahogi.
+   Allah ka shukar hai ke mujhe aap jaisi badi behen mili.
+   <br><br>
+   Main dua karti hoon ke Allah aapki zindagi ko
+   khushiyon, sukoon, sehat aur kamyabi se bhar de.
+   Aapki har jaiz dua qubool ho aur Allah hamesha
+   aapko apni hifazat mein rakhe.
+   <br><br>
+   Aap hamesha khush raho, muskurati raho.
+   Love you so much, Dii! ❤️
+  </p>
+  <p><b>Aameen Ya Rabb-ul-Alameen 🤲</b></p>
+ </div>
+
+ <div class="card">
+  <h2>Our Beautiful Memories 📸</h2>
+  <p>Choose your favourite pictures together!</p>
+  <input type="file" id="photos" accept="image/*" multiple>
+  <div id="gallery"></div>
+ </div>
+
+ <div class="card">
+  <h2>A Special Dua 🤲</h2>
+  <p>
+   May Allah bless you with endless happiness,
+   strong Imaan, good health, peace and success.
+   May every coming year bring you closer to
+   everything good. Aameen.
+  </p>
+  <div class="moon">🌙✨</div>
+  <h2>Lots of Love, Dii! 💕</h2>
+ </div>
+
+ <footer>Made with love by your little sister 💗</footer>
+</main>
+
+<script>
+document.getElementById('photos').addEventListener('change',function(e){
+ const gallery=document.getElementById('gallery');
+ gallery.innerHTML='';
+ [...e.target.files].slice(0,4).forEach(file=>{
+  const img=document.createElement('img');
+  img.src=URL.createObjectURL(file);
+  gallery.appendChild(img);
+ });
+});
+</script>
+</body>
+</html>
